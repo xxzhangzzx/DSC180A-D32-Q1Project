@@ -1,0 +1,9 @@
+{
+  "step": 4690,
+  "planned_steps": 4690,
+  "images_seen": 600000,
+  "epoch_equivalents": 10.0,
+  "smoke": false,
+  "complete": true,
+  "training_seconds": 147.81220082496293
+}

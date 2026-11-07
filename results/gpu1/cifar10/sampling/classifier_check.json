@@ -1,0 +1,18 @@
+{
+  "n_test": 10000,
+  "accuracy": 0.9438,
+  "schema": 1,
+  "source": "vendor/cifar10_edm_lab.ipynb",
+  "edm_commit": "008a4e5316c8e3bfe61a62f874bddba254295afb",
+  "source_sha256": "a3604a1438a06df87c271d7463cf6d823e2cc04dbd680c08094d91cd39acea1a",
+  "run_mode": "checkpoint",
+  "torch": "2.8.0+cu128",
+  "numpy": "2.5.2",
+  "device": "cuda:0",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "inference_batch": 64,
+  "cpu_threads": 4,
+  "sampler": "deterministic Heun, 18 levels, sigma 80 to 0.002 then 0, rho=7",
+  "initial_noise": "single CPU torch.Generator tensor per seed; paired across settings and independent of inference batch",
+  "evaluation": "EDM Inception-2015 2048-dimensional features, unbiased sample covariance; FID sample counts recorded"
+}

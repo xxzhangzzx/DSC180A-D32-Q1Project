@@ -1,0 +1,20 @@
+{
+  "generator_sha256": "22dbe0dfde83305436b08aac1cf8bd8a8b6de19f864bbecc068f867e188ac84c",
+  "generator_step": 4690,
+  "generator_images_seen": 600000,
+  "evaluator_sha256": "05e955d1c14856991785c408f9a818b5d887cdc2c5142d63eac134367f50b7fe",
+  "n_generated_per_w": 1000,
+  "seed": 20261106,
+  "sampling_steps": 16,
+  "sampler": "course DDIM eta=0",
+  "weights": [
+    0.0,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "feature_space": "course frozen MNIST classifier 128-D ReLU features",
+  "reference": "MNIST test",
+  "n_reference": 10000,
+  "smoke": false
+}

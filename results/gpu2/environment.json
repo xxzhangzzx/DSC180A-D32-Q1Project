@@ -1,0 +1,34 @@
+{
+  "recorded_utc": "2026-11-07T00:18:03.919085+00:00",
+  "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+  "platform": "Linux-6.8.0-138-generic-x86_64-with-glibc2.39",
+  "torch": "2.8.0+cu128",
+  "torchvision": "0.23.0+cu128",
+  "torch_cuda": "12.8",
+  "cuda_available": true,
+  "cpu_count": 256,
+  "torch_cpu_threads": 128,
+  "devices": [
+    {
+      "index": 0,
+      "name": "NVIDIA GeForce RTX 4090",
+      "total_memory_gib": 23.52,
+      "compute_capability": [
+        8,
+        9
+      ]
+    }
+  ],
+  "packages": {
+    "numpy": "2.5.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "pandas": "3.1.1",
+    "pyarrow": "26.0.1",
+    "Pillow": "13.0.0",
+    "requests": "2.34.2",
+    "click": "8.5.1",
+    "tqdm": "4.70.1",
+    "psutil": "7.2.2"
+  }
+}

@@ -1,0 +1,11 @@
+numpy>=1.26,<3
+scipy>=1.11,<2
+matplotlib>=3.8,<4
+pandas>=2.1,<4
+pyarrow>=14,<27
+Pillow>=10,<14
+requests>=2.31,<3
+click>=8,<9
+tqdm>=4.66,<5
+psutil>=5.9,<8
+

@@ -1,0 +1,34 @@
+{
+  "edm_commit": "008a4e5316c8e3bfe61a62f874bddba254295afb",
+  "files": {
+    "edm-cifar10-32x32-uncond-vp.pkl": {
+      "sha256": "4d5dcc1f1d0d41c8934ad21626eeddbdc0460182becf9fc059a0631b1eedb4da",
+      "bytes": 223173327
+    },
+    "edm-cifar10-32x32-cond-vp.pkl": {
+      "sha256": "b27385e4f2f8d4d1e2e2c03864c5a9574a0c58ba81eb11625ae6d15c401f4796",
+      "bytes": 223183453
+    },
+    "cifar10-32x32.npz": {
+      "sha256": "4ada108cdfd8e43409ed427f5f76631beac9b9617cdcaf416d41b1e161d85969",
+      "bytes": 33571316
+    },
+    "inception-2015-12-05.pkl": {
+      "sha256": "a31bd1d4522101109044ec28621a5fcb591ed6115e0d58104fc013fa01ef94f7",
+      "bytes": 95617399
+    },
+    "cifar10_resnet56-187c023a.pt": {
+      "sha256": "187c023aee0c9cf3093a682d9447a538cbaf5489f7ae78a7df4edf2246ce380b",
+      "bytes": 3555463
+    },
+    "cifar10-train.parquet": {
+      "sha256": "8428b53a88a11ac374111006708df51469e315a22ac6d66470afd9c78d2ae883",
+      "bytes": 119705255
+    },
+    "cifar10-test.parquet": {
+      "sha256": "841389e6f2d64f28bf17310e430aebac20ec3ba611a3c5e231dc93c645ce84de",
+      "bytes": 23940850
+    }
+  },
+  "compatibility_patch": "torch_utils/misc.py Sampler super().__init__() for modern PyTorch"
+}
