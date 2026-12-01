@@ -81,4 +81,4 @@ The numbering below follows the **combined Q1 report**. For a fresh checkpoint r
 | Table 4 · replication versus the paper | PA7 §5b generates samples; §5c evaluates and times them | `comparison.csv`, `timing.json`, one `quality.json` per setting |
 | Figures A1–A2 · class-conditioned samples and denoising trajectories | `cifar sample` | `unconditional_samples.png`, `conditional_samples.png`, `cfg_cat_samples.png`, `trajectory_*.png` |
 | Figures A3–A4 · nearest training images and small-model guidance grids | `cifar evaluate-training` for each subset size | `subset100_nearest.png`, `subset1000_nearest.png`, `subset100_cfg.png`, `subset1000_cfg.png` |
-| Figures A5–A7 · first 16 seeds per class | PA7 §5d | A5: `unguided_first16.png`. A6: `na3_first16.png`, `na8_first16.png`. A7: `rfm_first16.png`, `na_rfm_first16.png`. |
+| Figures A5–A7 · first 16 seeds per class | PA7 Section 5d | A5: `unguided_first16.png`. A6: `na3_first16.png`, `na8_first16.png`. A7: `rfm_first16.png`, `na_rfm_first16.png`. |
