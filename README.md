@@ -74,11 +74,14 @@ The numbering below follows the **combined Q1 report**. For a fresh checkpoint r
 
 | Final report item | Command or notebook section | Output files |
 | --- | --- | --- |
-| Table 1 and Figure 1 · pretrained CIFAR-10 guidance | `cifar sample`, then `plot_results.py` | `cifar_guidance.csv`, `cifar_metrics.png` |
-| Figure 2 · small-subset training loss and snapshot FID | Both `cifar train` and `cifar evaluate-training` runs, then `plot_results.py` | `training_metrics.png`, `training_snapshots.csv` |
-| Table 2 and Figure 3 · MNIST guidance | `mnist evaluate` produces the grid; `plot_results.py` writes the table | `mnist_guidance.csv`, `cfg_grid.png` |
-| Figure 4 and Table 3 · class means, PCA directions and RFM validation AUC | PA7 §5a | `means_and_pca.png`, `rfm_auc.csv` |
-| Table 4 · replication versus the paper | PA7 §5b generates samples; §5c evaluates and times them | `comparison.csv`, `timing.json`, one `quality.json` per setting |
-| Figures A1–A2 · class-conditioned samples and denoising trajectories | `cifar sample` | `unconditional_samples.png`, `conditional_samples.png`, `cfg_cat_samples.png`, `trajectory_*.png` |
-| Figures A3–A4 · nearest training images and small-model guidance grids | `cifar evaluate-training` for each subset size | `subset100_nearest.png`, `subset1000_nearest.png`, `subset100_cfg.png`, `subset1000_cfg.png` |
-| Figures A5–A7 · first 16 seeds per class | PA7 Section 5d | A5: `unguided_first16.png`. A6: `na3_first16.png`, `na8_first16.png`. A7: `rfm_first16.png`, `na_rfm_first16.png`. |
+| Table 1 and Figure 1 · RFM validation AUC, class means and PCA directions | PA7 Section 5a | `rfm_auc.csv`, `means_and_pca.png` |
+| Table 2 and Figure 2 · pretrained CIFAR-10 guidance | `cifar sample`, then `plot_results.py` | `cifar_guidance.csv`, `cifar_metrics.png`; the classifier's real-image accuracy is in `classifier_check.json` |
+| Table 3 and Figure 3 · snapshot FID and training loss of the small CIFAR-10 models | Both `cifar train` and `cifar evaluate-training` runs, then `plot_results.py` | `training_snapshots.csv`, `training_metrics.png` |
+| Table 4 · nearest-image distances of the small CIFAR-10 models | `cifar evaluate-training` for each subset size, then `plot_results.py` | `nearest_images.csv` |
+| Table 5 and Figures 4–5 · MNIST guidance | `mnist evaluate` produces the grid and metrics; `plot_results.py` writes the table and Figure 4 | `mnist_guidance.csv`, `mnist_metrics.png`, `cfg_grid.png`; network evaluations, pixel variance and the classifier's real-image accuracy are in `metrics.json` |
+| Figure 6 · MNIST training loss | `mnist train` logs the loss; `mnist figures` plots it with a 100-update mean | `loss.jsonl`, `training_loss.png` |
+| Table 6 · replication versus the paper | PA7 Section 5b generates samples; Section 5c evaluates and times them | `comparison.csv`, `timing.json`, one `quality.json` per setting |
+| Figures A1–A3 · pretrained CIFAR-10 samples | `cifar sample` | A1: `unconditional_samples.png`. A2: `conditional_samples.png`. A3: `cfg_cat_samples.png`. |
+| Figures A4–A6 · denoising trajectories | `cifar sample` | A4: `trajectory_unconditional.png`. A5: `trajectory_conditional_w1.png`. A6: `trajectory_cfg_w4.png`. |
+| Figures A7–A10 · nearest training images and small-model guidance grids | `cifar evaluate-training` for each subset size | A7: `subset100_nearest.png`. A8: `subset100_cfg.png`. A9: `subset1000_nearest.png`. A10: `subset1000_cfg.png`. The grid accuracies are in each `evaluation.json`. |
+| Figures A11–A15 · first 16 seeds per class | PA7 Section 5d | A11: `unguided_first16.png`. A12: `na3_first16.png`. A13: `na8_first16.png`. A14: `rfm_first16.png`. A15: `na_rfm_first16.png`. |
